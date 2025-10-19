@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleksi Bilangan Ganjil dan Genap</title>
+</head>
+<body>
+
+    <h3>Bilangan Ganjil dan Genap dari 1-10</h3>
+
+    <script language="javascript">
+        let jumlahGenap = 0;
+        let jumlahGanjil = 0;
+
+        document.write("<b>Bilangan Genap:</b> ");
+        for (let i = 1; i <= 10; i++) {
+            if (i % 2 === 0) {
+                jumlahGenap++;
+                document.write(i + " ");
+            }
+        }
+
+        document.write("<br><b>Bilangan Ganjil:</b> ");
+        for (let i = 1; i <= 10; i++) {
+            if (i % 2 !== 0) {
+                jumlahGanjil++;
+                document.write(i + " ");
+            }
+        }
+
+        document.write("<br><br><b>Jumlah Bilangan Genap:</b> " + jumlahGenap);
+        document.write("<br><b>Jumlah Bilangan Ganjil:</b> " + jumlahGanjil);
+    </script>
+
+</body>
+</html>

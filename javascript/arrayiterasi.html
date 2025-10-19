@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iterasi Array</title>
+    <script>
+        function tampilkanArray() {
+            const hari = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jum'at", "Sabtu"];
+            const bulan = ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"];
+
+            document.write("<b>Hari dalam seminggu:</b><br>");
+            for (let i = 0; i < hari.length; i++) {
+                document.write((i + 1) + ". " + hari[i] + "<br>");
+            }
+
+            document.write("<br>"); 
+
+            document.write("<b>Bulan dalam setahun:</b><br>");
+            for (let j = 0; j < bulan.length; j++) {
+                document.write((j + 1) + ". " + bulan[j] + "<br>");
+            }
+        }
+    </script>
+</head>
+<body onload="tampilkanArray()">
+</body>
+</html>

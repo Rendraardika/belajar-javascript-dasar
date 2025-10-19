@@ -1,0 +1,22 @@
+<html >
+<head>
+<title>:Event Click:</title>
+<body>
+<script language="JavaScript">
+function calc1(form) {
+    a = form.a.value/100;
+    b = a * form.b.value;
+    form.total1.value = b;
+}
+</script>
+</head>
+<body>
+<form name="form">
+Persentase : <input type="text" name="a" size=5></br>
+Angka Di Presentase : <input type="text" name="b" size=5> </br>
+<input type="button" value="Calculate" onClick="calc1(this.form)">
+</br>
+<input type="text" name="total1" size=5 maxlength=40>
+</form>
+</body>
+</html>

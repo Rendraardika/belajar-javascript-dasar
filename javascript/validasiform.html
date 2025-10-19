@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pendaftaran</title>
+    <script>
+        function validateForm() {
+            let nama = document.forms["pendaftaran"]["nama"].value;
+            let email = document.forms["pendaftaran"]["email"].value;
+            let alamat = document.forms["pendaftaran"]["alamat"].value;
+
+            if (nama == "" || email == "" || alamat == "") {
+                alert("Semua field harus diisi!");
+                return false;
+            }
+            return true;
+        }
+    </script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            width: 300px;
+            border: 1px solid black;
+            padding: 10px;
+        }
+        input, textarea {
+            width: 100%;
+            margin-bottom: 10px;
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <form name="pendaftaran" onsubmit="return validateForm()">
+        <h3>Form Pendaftaran:</h3>
+        <label>Nama:</label>
+        <input type="text" name="nama" placeholder="Masukkan Nama">
+
+        <label>E-mail:</label>
+        <input type="email" name="email" placeholder="Masukkan Email">
+
+        <label>Alamat :</label>
+        <textarea name="alamat" rows="3" placeholder="Masukkan Alamat"></textarea>
+
+        <input type="submit" value="Kirim">
+    </form>
+</div>
+
+</body>
+</html>
